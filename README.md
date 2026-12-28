@@ -35,4 +35,4 @@ My work here is a growing collection of engineering investigations, computationa
 
 [Engineering Portfolio](https://abdirahman-eng.github.io/) · [LinkedIn](https://www.linkedin.com/in/abdirahman-mohamed-eng)
 
-<sub>Profile artwork: mathematically generated illustrations, not simulation outputs. <a href="scripts/generate_artwork.py">View the generator.</a></sub>
+<sub>Profile artwork are mathematically generated illustrations for artistic purposes. <a href="scripts/generate_artwork.py">View the generator.</a></sub>
