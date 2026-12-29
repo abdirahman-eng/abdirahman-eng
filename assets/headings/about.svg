@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44" role="img"><desc>Decorative geometric heading emblem.</desc><style>
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 48s linear infinite}
+.sway{transform-box:fill-box;transform-origin:center;animation:sway 18s ease-in-out infinite}
+.flow{stroke-dasharray:12 9;animation:flow 9s linear infinite}
+.pulse{animation:pulse 5s ease-in-out infinite}
+.reveal{stroke-dasharray:240;stroke-dashoffset:0;animation:reveal 13s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes sway{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+@keyframes flow{to{stroke-dashoffset:-126}}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes reveal{0%,100%{stroke-dashoffset:0}50%{stroke-dashoffset:20}}
+@media(prefers-reduced-motion:reduce){.spin,.sway,.flow,.pulse,.reveal{animation:none!important;stroke-dashoffset:0}}
+</style><style>.ink{stroke:#155a9f}@media(prefers-color-scheme:dark){.ink{stroke:#8bbce9}}</style><g class="ink reveal" stroke-width="1.1" fill="none" stroke-linejoin="round" stroke-linecap="round"><circle cx="22" cy="22" r="16"/><ellipse cx="22" cy="22" rx="8" ry="16"/><ellipse cx="22" cy="22" rx="16" ry="8"/><path d="M3 22H41M22 3V41"/></g></svg>
