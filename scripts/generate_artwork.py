@@ -132,6 +132,30 @@ def tool(label,mark,colour,vendor):
     for i,line in enumerate(label.split("|")):
         body+=f'<text x="47" y="{65+12*i}" class="label" text-anchor="middle" font-family="Arial,sans-serif" font-size="10.3">{escape(line)}</text>'
     return svg(94,81,body,st,label.replace("|"," "))
+# Original line pictograms for practical competencies; not software logos.
+SKILLS = {
+    "mechanical-assembly": ("Mechanical|assembly", '<path d="M4 13L12 8L20 13V22L12 27L4 22ZM20 13L28 8L36 13V22L28 27L20 22M12 8V17L4 22M28 8V17L20 22"/>'),
+    "prototyping": ("Prototyping", '<path d="M6 10H34L31 18H9ZM12 18V30H28V18M14 6H26M20 6V10M13 25H27"/>'),
+    "workshop": ("Workshop &|makerspace", '<path d="M5 7H35V18H5ZM10 18V32M30 18V32M8 25H32M11 12H17M23 12H29"/>'),
+    "power-tools": ("Power tools", '<path d="M6 10H24L29 14H36V18H29L24 21H18L16 32H10L12 21H6ZM29 12V20M5 13H2"/>'),
+    "fault-diagnosis": ("Fault diagnosis", '<circle cx="17" cy="17" r="10"/><path d="M24 24L35 35M9 17H13L15 12L19 22L21 17H25"/>'),
+    "bike-maintenance": ("Motorcycle &|e-bike repair", '<circle cx="8" cy="28" r="6"/><circle cx="32" cy="28" r="6"/><path d="M8 28L17 16L23 28L8 28M23 28L30 11H34M17 16H25M14 13H19M32 28L30 11"/>'),
+    "breadboards": ("Breadboard|prototyping", '<rect x="5" y="6" width="30" height="28" rx="3"/><path d="M9 12H31M9 28H31M12 17h3m5 0h3m5 0h2M12 23h3m5 0h3m5 0h2M12 12V17M28 23V28"/>'),
+    "circuitry": ("Circuitry", '<rect x="12" y="12" width="16" height="16" rx="2"/><path d="M5 15H12M5 21H12M5 27H12M28 15H35M28 21H35M28 27H35M15 5V12M21 5V12M27 5V12M15 28V35M21 28V35M27 28V35"/><circle cx="20" cy="20" r="3"/>'),
+    "soldering": ("Soldering", '<path d="M8 27L25 10L30 15L13 32ZM25 10L29 6L34 11L30 15M8 27L4 36L13 32M4 36H23M27 32L31 29"/>'),
+    "electronics-assembly": ("Electronics|assembly", '<rect x="5" y="5" width="30" height="30" rx="3"/><rect x="10" y="10" width="10" height="10" rx="1"/><path d="M20 15H29V28H14M10 25H16V33M24 10H30M24 32H29"/><circle cx="29" cy="28" r="2"/>'),
+    "uav-design": ("UAV design|& fabrication", '<path d="M4 21L20 15L36 21L20 25ZM20 15V7M17 7H23M20 25V33M14 33H26M4 21L6 24M36 21L34 24"/>'),
+    "uav-piloting": ("UAV piloting", '<rect x="5" y="13" width="30" height="20" rx="5"/><circle cx="13" cy="23" r="4"/><circle cx="27" cy="23" r="4"/><path d="M16 13L12 6M24 13L28 6M13 19V27M9 23H17M27 19V27M23 23H31"/>'),
+    "live-diagnosis": ("Live technical|diagnosis", '<rect x="4" y="6" width="32" height="25" rx="2"/><path d="M7 20H13L16 13L21 27L25 17L28 20H33M16 31V35M24 31V35M12 35H28"/>')
+}
+def skill(label,glyph):
+    st='<style>.label{fill:#101b2d}.panel{fill:#f7f5ef}@media(prefers-color-scheme:dark){.label{fill:#f7f5ef}.panel{fill:#101b2d}}</style>'
+    body='<rect class="panel" width="94" height="81" rx="5"/><rect x="23" y="3" width="48" height="48" rx="8" fill="#101b2d" stroke="#426286" stroke-width=".6"/>'
+    body+=f'<g transform="translate(30 10) scale(.85)" stroke="#8bbce9" stroke-width="1.45" fill="none" stroke-linecap="round" stroke-linejoin="round">{glyph}</g>'
+    for i,line in enumerate(label.split("|")):
+        body+=f'<text x="47" y="{65+12*i}" class="label" text-anchor="middle" font-family="Arial,sans-serif" font-size="10.3">{escape(line)}</text>'
+    return svg(94,81,body,st,label.replace("|"," "))
+
 if __name__=="__main__":
     for mode,palette in PALETTES.items():
         for name,fn in (("hero",hero),("disciplines",disciplines)):
@@ -140,3 +164,6 @@ if __name__=="__main__":
         target=ASSETS/"headings"/f"{name}.svg";target.parent.mkdir(parents=True,exist_ok=True);target.write_text(heading(motif),encoding="utf-8")
     for name,params in TOOLS.items():
         target=ASSETS/"toolkit"/f"{name}.svg";target.parent.mkdir(parents=True,exist_ok=True);target.write_text(tool(*params),encoding="utf-8")
+
+    for name,params in SKILLS.items():
+        (ASSETS/"toolkit"/f"{name}.svg").write_text(skill(*params),encoding="utf-8")

@@ -74,9 +74,19 @@ Multi-disciplinary MEng student and aspiring systems engineer with experience in
 
 ### Practical Engineering
 
-Mechanical assembly | Prototyping | Workshop and makerspace experience | Power tools | Fault diagnosis | Motorcycle and e-bike maintenance | Arduino and breadboard prototyping | Circuitry | Soldering | Electronics assembly and disassembly
-
-<p><img src="assets/toolkit/arduino.svg" width="94" height="81" alt="Arduino" title="Arduino"></p>
+<p>
+  <img src="assets/toolkit/mechanical-assembly.svg" width="94" height="81" alt="Mechanical assembly" title="Mechanical assembly">
+  <img src="assets/toolkit/prototyping.svg" width="94" height="81" alt="Prototyping" title="Prototyping">
+  <img src="assets/toolkit/workshop.svg" width="94" height="81" alt="Workshop and makerspace experience" title="Workshop and makerspace experience">
+  <img src="assets/toolkit/power-tools.svg" width="94" height="81" alt="Power tools" title="Power tools">
+  <img src="assets/toolkit/fault-diagnosis.svg" width="94" height="81" alt="Fault diagnosis" title="Fault diagnosis">
+  <img src="assets/toolkit/bike-maintenance.svg" width="94" height="81" alt="Motorcycle and e-bike maintenance and repair" title="Motorcycle and e-bike maintenance and repair">
+  <img src="assets/toolkit/arduino.svg" width="94" height="81" alt="Arduino" title="Arduino">
+  <img src="assets/toolkit/breadboards.svg" width="94" height="81" alt="Arduino and breadboard prototyping" title="Arduino and breadboard prototyping">
+  <img src="assets/toolkit/circuitry.svg" width="94" height="81" alt="Circuitry" title="Circuitry">
+  <img src="assets/toolkit/soldering.svg" width="94" height="81" alt="Soldering" title="Soldering">
+  <img src="assets/toolkit/electronics-assembly.svg" width="94" height="81" alt="Electronics assembly and disassembly" title="Electronics assembly and disassembly">
+</p>
 
 ### UAV and Autonomous Systems
 
@@ -84,9 +94,10 @@ Mechanical assembly | Prototyping | Workshop and makerspace experience | Power t
   <img src="assets/toolkit/betaflight.svg" width="94" height="81" alt="Betaflight" title="Betaflight">
   <img src="assets/toolkit/ardupilot.svg" width="94" height="81" alt="ArduPilot" title="ArduPilot">
   <img src="assets/toolkit/expresslrs.svg" width="94" height="81" alt="ExpressLRS" title="ExpressLRS">
+  <img src="assets/toolkit/uav-design.svg" width="94" height="81" alt="Custom UAV design and fabrication" title="Custom UAV design and fabrication">
+  <img src="assets/toolkit/uav-piloting.svg" width="94" height="81" alt="UAV piloting" title="UAV piloting">
+  <img src="assets/toolkit/live-diagnosis.svg" width="94" height="81" alt="Live technical diagnosis" title="Live technical diagnosis">
 </p>
-
-Custom UAV design and fabrication | UAV piloting | Live technical diagnosis
 
 ## <img src="assets/headings/projects.svg" width="32" height="32" alt=""> Projects
 
